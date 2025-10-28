@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, Arial; background: #0b0f19; color: #e7eaf3; margin: 0; }
+
+.layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+.sidebar { background: #0f1424; border-right: 1px solid #1c2440; padding: 16px; }
+.logo { font-weight: 700; font-size: 18px; margin-bottom: 12px; }
+.nav { display: flex; flex-direction: column; gap: 12px; }
+.new-chat { background: #1a4bff; color: #fff; border: 0; padding: 10px 12px; border-radius: 8px; cursor: pointer; }
+.history { font-size: 12px; color: #99a3c2; }
+
+.chat { display: grid; grid-template-rows: auto 1fr auto; }
+.chat-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid #1c2440; }
+.title { font-weight: 600; }
+.status-pill { background: #122046; padding: 6px 10px; border-radius: 999px; font-size: 12px; color: #9ab0ff; }
+
+.messages { padding: 20px; display: flex; flex-direction: column; gap: 14px; overflow: auto; }
+.bubble { max-width: 70%; padding: 12px 14px; border-radius: 14px; white-space: pre-wrap; line-height: 1.45; }
+.bot { background: #121a33; border: 1px solid #1e2a52; }
+.user { margin-left: auto; background: #1a4bff; color: #fff; }
+
+.composer { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 14px 20px; border-top: 1px solid #1c2440; }
+input { width: 100%; background: #0f1424; color: #e7eaf3; border: 1px solid #1c2440; border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+.actions { display: flex; gap: 8px; }
+.send, .mic { background: #1a4bff; color: white; border: 0; border-radius: 12px; padding: 10px 14px; cursor: pointer; }
+.mic { background: #203056; }
+

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RAG + Voice POC</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="logo">RAG Voice</div>
+        <div class="nav">
+          <button class="new-chat" id="newChat">New Chat</button>
+          <div class="history" id="history"></div>
+        </div>
+      </aside>
+      <main class="chat">
+        <div class="chat-header">
+          <div class="title">Assistant</div>
+          <div class="status-pill" id="status">Idle</div>
+        </div>
+        <div class="messages" id="messages"></div>
+        <div class="composer">
+          <input id="query" placeholder="Ask anything..." />
+          <div class="actions">
+            <button id="mic" class="mic">🎤</button>
+            <button id="send" class="send">Send</button>
+          </div>
+        </div>
+      </main>
+    </div>
+    <audio id="player" hidden></audio>
+    <script src="/static/app.js"></script>
+  </body>
+  </html>
+
+
